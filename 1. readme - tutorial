@@ -1,0 +1,14 @@
+Youtube: @HCKaito_iZumiXD
+
++ Creating cheat games with (CHEAT ENGINE)
+ 1. Scan & Find Address Of Value (IgglePop)
+ 2. Change the value one by one (Manual Or Automate with python)
+ 3. Generate memory map (pointer) & Find Static Address
+  - Search Address And Offset & Synchronize
+ 4. Close the game (IgglePop)/ReLaunch(IgglePop) & Open Process (IgglePop)
+ 5. Write simple script with python interpreter (Python Library: pymem)
+  - (if library not exist) Install Library For Python -> pip install pymem
+ 6. Read the address (check value from address before write the new value)
+ 7. Save the cheat engine progress
+ 
+ END - (Subscribe, Comment & Like/Donate For Support :3)

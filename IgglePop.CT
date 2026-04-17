@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="45">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>4</ID>
+      <Description>"StaticPointer"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>"IgglePop.exe"+00149BE8</Address>
+      <Offsets>
+        <Offset>14</Offset>
+        <Offset>120</Offset>
+        <Offset>D8</Offset>
+        <Offset>118</Offset>
+        <Offset>C</Offset>
+        <Offset>4</Offset>
+        <Offset>14C</Offset>
+      </Offsets>
+    </CheatEntry>
+  </CheatEntries>
+  <UserdefinedSymbols/>
+</CheatTable>
